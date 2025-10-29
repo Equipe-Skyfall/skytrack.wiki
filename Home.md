@@ -12,19 +12,19 @@
 
 ## 🧭 Início Rápido
 
-* [**Instalação e Configuração**](./Instalação/instalacao.md)
+* [**Instalação e Configuração**](./Instalação.md)
     * *Pré-requisitos e como colocar o projeto no ar.*
-* [**Como Contribuir**](./Contribuicao/contribuicao.md)
+* [**Como Contribuir**](Como-contribuir.md)
     * *Fluxo de Git, convenções de código e testes.*
-* [**Leia-me Principal [README](https://github.com/Equipe-Skyfall/skytrack/edit/main/README.md)
+* [**Leia-me Principal README**](./README.md)
     * *Voltar para o arquivo de introdução do repositório.*
 
 ## 🧩 Documentação Viva
 
 Nesta seção estão os guias curtos para manter a documentação sempre atualizada e acionável. Leia as regras de contribuição para atualizar a documentação, em caso de dúvidas consulte o Product Owner ou o responsável pela documentação.
 
-- [Checklist de Deploy](deployment-checklist.md)
-- [Como contribuir com a documentação](./Contribuicao/contribuicao.md)
+- [Checklist de Deploy](./Deployment-Checklist.md)
+- [Como contribuir com a documentação](./Como-contribuir.md)
 
 ### Como contribuir rapidamente
 
