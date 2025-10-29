@@ -16,7 +16,7 @@
     * *Pré-requisitos e como colocar o projeto no ar.*
 * [**Como Contribuir**](./Contribuicao/contribuicao.md)
     * *Fluxo de Git, convenções de código e testes.*
-* [**Leia-me Principal [README](https://github.com/Equipe-Skyfall/skytrack/edit/main/README.md)
+* [**Leia-me Principal README**](https://github.com/Equipe-Skyfall/skytrack/edit/main/README.md)
     * *Voltar para o arquivo de introdução do repositório.*
 
 ## 🧩 Documentação Viva
