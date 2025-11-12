@@ -1,6 +1,6 @@
 ### 📖 Documentação Principal
 
-* [Início (Home)](/Home)
+* [Início (Home)](/skytrack.wiki/Home.md)
 * [Visão Geral do Projeto](/Visao-Geral)
 * [Estrutura do Código](/Estrutura-do-Codigo)
 
@@ -8,7 +8,7 @@
 
 ### ⚙️ Guias de Configuração
 
-* [Instalação Local](/Instalacao-Local)
+* [Instalação Local](/skytrack.wiki/Instalação.md)
     * [Requisitos de Software](/Requisitos)
     * [Passos de Configuração](/Configuracao-Inicial)
 * [Configuração do Ambiente de Produção](/Ambiente-Producao)
