@@ -1,22 +1,20 @@
 ### 📖 Documentação Principal
 
-* [Início (Home)](/skytrack.wiki/Home.md)
-* [Visão Geral do Projeto](/Visao-Geral)
-* [Estrutura do Código](/Estrutura-do-Codigo)
+* [Início](Home.md)
+* [Requisitos](Requisitos.md)
+* [Checklist de Deploy](Deployment-Checklist.md)
 
 <hr>
 
 ### ⚙️ Guias de Configuração
 
-* [Instalação Local](/skytrack.wiki/Instalação.md)
-    * [Requisitos de Software](/Requisitos)
-    * [Passos de Configuração](/Configuracao-Inicial)
-* [Configuração do Ambiente de Produção](/Ambiente-Producao)
+* [Instalação Local](Instalação.md)
+    * [Requisitos de Software](Requisitos.md)
+    * [Passos de Configuração](Instalação.md)
+* [Configuração do Ambiente de Produção](Deployment-Checklist.md)
 
 <hr>
 
-### 💡 Ajuda e Recursos
+### 💡 Contribuição
 
-* [FAQ - Perguntas Frequentes](/FAQ)
-* [Contribuindo (Guia)](/Guia-Contribuicao)
-* [Reportar um Bug](/Reportar-Bug)
+* [Como Contribuir](Como-contribuir.md)
