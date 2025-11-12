@@ -16,7 +16,7 @@
 
 ### ⚙️ Processo
 
-* [Instalação](Instalacao) — Guia de instalação local e configuração
+* [Instalação](Instalação) — Guia de instalação local e configuração
 * [Como Contribuir](Como-contribuir) — Guia para contributions e styleguide
 
 ---
