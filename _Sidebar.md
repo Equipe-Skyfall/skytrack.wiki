@@ -1,20 +1,32 @@
-### 📖 Documentação Principal
+### 🏠 Home
 
-* [Início](Home)
-* [Requisitos](Requisitos)
-* [Checklist de Deploy](Deployment-Checklist)
+* [Home](Home) — Índice e visão geral do projeto
 
-<hr>
+---
 
-### ⚙️ Guias de Configuração
+---
 
-* [Instalação Local](Instalacao)
-    * [Requisitos de Software](Requisitos)
-    * [Passos de Configuração](Instalacao)
-* [Configuração do Ambiente de Produção](Deployment-Checklist)
+### 📦 Produto
 
-<hr>
+* [Requisitos](Requisitos) — Requisitos funcionais e não funcionais
 
-### 💡 Contribuição
+---
 
-* [Como Contribuir](Como-contribuir)
+---
+
+### ⚙️ Processo
+
+* [Instalação](Instalacao) — Guia de instalação local e configuração
+* [Como Contribuir](Como-contribuir) — Guia para contributions e styleguide
+
+---
+
+
+---
+
+### 🚀 DevOps
+
+* [Checklist de Deploy](Deployment-Checklist) — Passos para provisionamento e deploy
+
+* [Arquitetura do Projeto](Arquitetura-do-projeto)
+
