@@ -14,6 +14,7 @@
 
 * [Instalação](Instalação) — Guia de instalação local e configuração
 * [Como Contribuir](Como-contribuir) — Guia para contributions e styleguide
+* [DoR e DoD Sprint 1](DoR-DoD-Sprint1) — Definition of Ready e Definition of Done Sprint 1
 
 ---
 
