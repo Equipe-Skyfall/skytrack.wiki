@@ -28,7 +28,7 @@ Backend:
 A documentação é viva e deve ser tratada como código: pequenas atualizações frequentes são preferíveis a grandes mudanças esporádicas.
 
 Processo
-- Abra um PR para qualquer alteração na pasta `docs/` ou `dev-docs`.
+- Abra um PR para qualquer alteração no repositório da wiki.
 - Inclua na descrição do PR um resumo curto das mudanças e, quando aplicável, links para issues ou commits relacionados.
 - Mantenha o texto claro e objetivo. (Seja objetivo e utilize Português).
 
