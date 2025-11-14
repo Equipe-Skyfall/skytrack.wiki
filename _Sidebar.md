@@ -4,13 +4,9 @@
 
 ---
 
----
-
 ### 📦 Produto
 
 * [Requisitos](Requisitos) — Requisitos funcionais e não funcionais
-
----
 
 ---
 
@@ -21,12 +17,8 @@
 
 ---
 
-
----
-
 ### 🚀 DevOps
 
 * [Checklist de Deploy](Deployment-Checklist) — Passos para provisionamento e deploy
-
 * [Arquitetura do Projeto](Arquitetura-do-projeto)
 
