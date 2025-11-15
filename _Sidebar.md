@@ -22,4 +22,6 @@
 
 * [Checklist de Deploy](Deployment-Checklist) — Passos para provisionamento e deploy
 * [Arquitetura do Projeto](Arquitetura-do-projeto)
+* [Teste de Integração](Teste-de-Integracao)
+
 
