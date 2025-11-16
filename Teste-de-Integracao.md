@@ -6,7 +6,10 @@ Teste de integração valida se as partes do sistema funcionam juntas:
 - **Backend (NestJS + Prisma)** → processa e salva
 - **Banco de Dados (PostgreSQL)** → armazena
 
-Diferente de teste unitário (testa função isolada com mock), o teste de integração usa **dados reais** e testa o **fluxo completo**.
+No **SkyTrack**, todos os testes usam **dados reais**:
+- ✅ PostgreSQL real (via Prisma)
+- ✅ APIs reais (testadas via Swagger)
+- ✅ Zero mocks - fluxo completo testado
 
 ---
 
@@ -28,21 +31,17 @@ Diferente de teste unitário (testa função isolada com mock), o teste de integ
 ## 4. Fluxo de desenvolvimento
 
 ### Passo a passo:
-1. Desenvolvedor cria o teste com **dados mockados** em sua branch da task
-2. Faz PR da task → `dev` → CI passa (mock evita erro)
-3. Após terminar a funcionalidade → volta na branch da task
-4. **Remove os dados mockados** → atualiza para usar **dados reais**
-5. Faz push → atualiza o PR da `dev` → `test`
-6. Alguém do time aprova → merge na `test` → CI roda com integração real
-
-### Resumo:
-- Branch `dev` → aceita arquivos mockados
-- Branch `test` → só aceita arquivos reais
+1. Desenvolvedor cria a funcionalidade em sua branch da task
+2. Cria o teste de integração **usando dados reais do BD**
+3. Faz PR da task → `dev` → CI roda os testes
+4. Após aprovação → merge na `dev`
+5. Quando pronto para integração completa → PR da `dev` → `test`
+6. Alguém do time aprova → merge na `test` → CI valida tudo
 
 ### Branches:
 - `feat/SS-123` → trabalho individual
-- `dev` → aceita **testes com mock** (teste unitário)
-- `test` → só aceita **testes sem mock** (teste de integração)
+- `dev` → testes e validações iniciais
+- `test` → testes de integração completos antes de produção
 - `main` → produção
 
 **Todas as branches `dev`, `test` e `main` são protegidas** (precisa aprovação para merge).
@@ -86,15 +85,17 @@ npm run build         # compila o projeto
 ## 7. Por que fazemos?
 
 ✅ Garante que front → back → banco funcionem juntos  
-✅ Pega bugs que teste unitário não vê  
+✅ Testa com dados reais do PostgreSQL (via Prisma)  
+✅ Valida APIs reais (documentadas no Swagger)  
 ✅ Dá segurança para mudar código depois  
 ✅ CI bloqueia código quebrado automaticamente  
+✅ Zero mocks = testes mais confiáveis
 
 ---
 
 ## 8. Exemplo prático - Backend (Integração REAL)
 
-Mesmo arquivo de teste, mas **sem mock**. Testa criando uma **estação** e verifica se salvou no **PostgreSQL**:
+Testa criando uma **estação** e verifica se salvou no **PostgreSQL** usando **Prisma**:
 
 ```typescript
 // tests/unit/stationController.test.ts
@@ -157,10 +158,11 @@ describe('POST /api/stations - Criar Estação', () => {
 ```
 
 **O que esse teste faz:**
-- ✅ Usa aplicação NestJS completa (não é mock)
+- ✅ Usa aplicação NestJS completa
 - ✅ Faz requisição HTTP real para `/api/stations`
-- ✅ Salva no banco PostgreSQL de verdade
+- ✅ Salva no banco PostgreSQL via Prisma
 - ✅ Verifica se os dados estão corretos no banco
+- ✅ Sem mocks - tudo real
 
 ---
 
@@ -171,5 +173,7 @@ describe('POST /api/stations - Criar Estação', () => {
 | **O que testar** | Fluxos críticos (alertas, estações, sensores) |
 | **Quando** | Durante/após desenvolvimento da feature |
 | **Onde rodar** | Localmente (`npm test`) + CI (automático) |
-| **Banco** | PostgreSQL real (não mock) |
+| **Banco** | PostgreSQL real via Prisma |
+| **APIs** | Testadas via Swagger (endpoints reais) |
+| **Mocks** | Zero - tudo usa dados reais |
 | **Aprovação** | CI passa + code review do time |
