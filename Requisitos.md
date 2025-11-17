@@ -1,9 +1,5 @@
 # Requisitos do Cliente — Skytrack
 
-Data: 2025-11-12
-
-Este documento reúne os requisitos funcionais e não funcionais do sistema Skytrack com base nas referências fornecidas (requisitos do cliente). Ele destina-se a servir como base para desenvolvimento, testes e validação de aceitação.
-
 ## 1. Visão Geral
 
 Skytrack é um sistema de monitoramento meteorológico que coleta, armazena, processa e exibe dados de estações meteorológicas. O foco é oferecer dashboards interativos, geração de alertas, APIs bem documentadas e um centro educacional para público estudantil.
@@ -97,13 +93,8 @@ Cada requisito funcional recebe um identificador (RFx), uma breve descrição, c
 
 ## 6. Anexos e Referências
 
-- Documento de requisitos original (imagens fornecidas pelo cliente)
+- Documento de requisitos original: `dev-docs/Orientacao Produto`
 - Guia de Instalação e Arquitetura: `dev-docs/instalacao.md`, `dev-docs/Arquitetura do projeto.pdf`
 - API docs: `src/api` (Swagger) — mantenha sincronizado
 
 ---
-
-Se quiser, eu posso:
-- gerar uma versão em HTML pronta para publicação;
-- criar issues/épicos no repositório com cada requisito;
-- gerar o arquivo `dev-docs/api-alerts-history.md` mencionado anteriormente.

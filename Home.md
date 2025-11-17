@@ -17,7 +17,6 @@
 ## 📑 Sumário
 - [Visão do Projeto](#visao-do-projeto)
 - [Cronograma do Projeto](#cronograma)
-- [Tecnologias utilizadas](#tecnologias)
 - [Padrões de Commit](#padrao)
 - [Requisitos](#requisitos)
 - [Product Backlog](#backlog)
@@ -59,11 +58,6 @@ Nosso projeto é um Sistema de Coleta de Dados Meteorológico em Tempo Real, com
 
 ---
 
-## 💻 Tecnologias utilizadas <a name="tecnologias"></a>
-<div align="center">
-<!-- badges omitted for brevity -->
-</div>
-
 ### 📃 Estrutura de Branches
 - **main** — versão estável
 - **dev** — desenvolvimento atual
@@ -99,8 +93,15 @@ Links para os Backlogs da Sprint estão no repositório principal (docs/Sprint X
 ---
 
 ## 👥 Equipe <a name="equipe"></a>
-Tabela de membros e links nos repositórios (mantida no README principal).
 
----
-
-> Esta página foi atualizada para refletir o README principal do projeto. Caso queira mais conteúdo (ex.: badges, imagens, ou detalhes de backlog), me diga e eu incorporo.
+|  Foto        |     Função    |           Nome            |                            LinkedIn                            |                      GitHub                       |
+| :----: | :-----------: | :-----------------------: | :------------------------------------------------------------: | :-----------------------------------------------: |
+| <img src="https://avatars.githubusercontent.com/u/160733714?v=4" width="75px"> | Product Owner  | Eduardo da Silva Fontes | [Linkedin](https://www.linkedin.com/in/eduardo-da-silva-fontes/)  | [GitHub](https://github.com/DuuhZero)           |
+| <img src="https://avatars.githubusercontent.com/u/162118889?v=4" width="75px"> | Dev Team | Eduardo Kuwahara Jr. |  [Linkedin](https://www.linkedin.com/in/eduardo-kuwahara-3b2267303/)  | [GitHub](https://github.com/EduardoKuwahara) |
+| <img src="https://avatars.githubusercontent.com/u/161594793?v=4" width="75px"> | Dev Team      | Eric Kawata |  [Linkedin](https://www.linkedin.com/in/eric-kawata-99678b302/)  | [GitHub](https://github.com/ericFatec)    |
+| <img src="https://avatars.githubusercontent.com/u/144804717?v=4" width="75px"> | Dev Team      | Fábio Hiroshi |  [Linkedin](https://www.linkedin.com/in/f%C3%A1bio-hiroshi-5393a51a0)  | [GitHub](https://github.com/FabioHiros)    |
+| <img src="https://avatars.githubusercontent.com/u/119539664?v=4" width="75px">|Dev Team| João Pedro França Alves de Souza |  [Linkedin](https://www.linkedin.com/in/joão-pedro-frança-alves-de-souza-8700a62b3/)  | [GitHub](https://github.com/jofran2001)  |
+| <img src="https://avatars.githubusercontent.com/u/162117916?v=4" width="75px"> | Dev Team  | João Vitor Rossi Ferreira |  [Linkedin](https://www.linkedin.com/in/joão-rossi-7311a0301/)  | [GitHub](https://github.com/joaorossiferreira)    |
+| <img src="https://avatars.githubusercontent.com/u/95691713?v=4" width="75px"> | Dev Team      | Kathellyn Caroline Alves dos Santos |  [Linkedin](https://www.linkedin.com/in/kathellyn-caroline-a562101b9)  | [GitHub](https://github.com/CarolineKathellyn)    |
+| <img src="https://avatars.githubusercontent.com/u/162117908?v=4" width="75px"> | Scrum Master      | Paulo Henrique Martins de Almeida |  [Linkedin](https://www.linkedin.com/in/paulo-almeida-3102452a7/)  | [GitHub](https://github.com/pauloalmeida46)    |
+| <img src="https://avatars.githubusercontent.com/u/161987258?v=4" width="75px"> | Dev Team      | Victor Daniel |  [Linkedin](https://www.linkedin.com/in/victor-daniel-ramos-bessa-1436a3215/)  | [GitHub](https://github.com/victordanielrb)    |

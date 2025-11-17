@@ -191,7 +191,6 @@ O Definition of Done estabelece os critérios que uma Task deve atender para ser
 
 ## 🔄 Melhoria Contínua
 
-Este documento é vivo e deve ser atualizado conforme a equipe identifica melhorias nos processos. Sugestões de alterações devem ser discutidas nas retrospectivas e implementadas via consenso da equipe.
+Este documento será atualizado conforme a equipe identifica melhorias nos processos.
 
 **Última atualização**: Sprint 1
-**Próxima revisão**: Retrospectiva Sprint 2

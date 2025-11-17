@@ -84,4 +84,4 @@ Ex: "hotfix: corrige vulnerabilidade crítica na autenticação de usuários"
 - Seja objetivo.
 
 # Contato
-- Para dúvidas sobre o formato da documentação, abra uma issue, contacte o Product Owner ou o responsável pela documentação.
+- Para dúvidas sobre o formato da documentação, abra uma issue ou contacte o Product Owner.
