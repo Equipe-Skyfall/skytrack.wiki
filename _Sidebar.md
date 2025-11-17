@@ -10,12 +10,11 @@
 
 ### ⚙️ Processo
 
-* [Arquitetura do Projeto](Arquitetura-do-projeto) — Design e componentes do sistema
 * [Instalação](Instalação) — Guia de instalação local
 * [DoR e DoD](DoR-DoD) — Critérios de qualidade
 * [Como Contribuir](Como-contribuir) — Processo de desenvolvimento
 
-### 🚀 Deploy
+### 🚀 DevOps
 
 * [Checklist de Deploy](Deployment-Checklist) — Processo de entrega - Esquema e Hierarquia de Etapas
 * [Arquitetura do Projeto](Arquitetura-do-projeto) — Design e componentes do sistema
