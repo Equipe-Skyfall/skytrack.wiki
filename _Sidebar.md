@@ -16,5 +16,5 @@
 
 * [Checklist de Deploy](Deployment-Checklist) — Passos para provisionamento e deploy
 * [Arquitetura do Projeto](Arquitetura-do-projeto) - Esquema e Hierarquia de Etapas
-* [Teste de Integração]()
+* [Teste de Integração](Teste-de-Integracao)
 
