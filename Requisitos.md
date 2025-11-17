@@ -82,16 +82,7 @@ Cada requisito funcional recebe um identificador (RFx), uma breve descrição, c
 - Observabilidade: logs, métricas e alertas operacionais básicos (uptime, erros de ingestão).
 - Testes: cobertura mínima de testes unitários para módulos críticos (ingestão, alertas, autenticação).
 
-## 5. Backlog e Priorização (sugestão)
-
-1. RF2 (Aquisição de dados) — infraestrutura de ingestão e persistência
-2. RF3 (Dashboards) — visualização e filtros
-3. RF5 (Alertas) — regras e histórico
-4. RF7 / RF9 (Admin + CRUD) — gestão e endpoints
-5. RNF3 / RNF4 / RNF5 — documentação, CI/CD
-6. RF6 (Centro Educacional) — conteúdo e UX
-
-## 6. Anexos e Referências
+## 5. Anexos e Referências
 
 - Documento de requisitos original: `dev-docs/Orientacao Produto`
 - Guia de Instalação e Arquitetura: `dev-docs/instalacao.md`, `dev-docs/Arquitetura do projeto.pdf`

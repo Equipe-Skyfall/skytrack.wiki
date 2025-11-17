@@ -4,17 +4,20 @@
 
 ### 📦 Produto
 
-* [Requisitos](Requisitos) — Requisitos funcionais e não funcionais
+* [Visão do Produto](Visao-do-Produto) — Problemas, objetivos e proposta de valor
+* [Funcionalidades](Funcionalidades) — Recursos e capacidades do sistema  
+* [Requisitos](Requisitos) — Especificações funcionais e não funcionais
 
 ### ⚙️ Processo
 
-* [Instalação](Instalação) — Guia de instalação local e configuração
-* [Como Contribuir](Como-contribuir) — Guia para contributions e styleguide
-* [DoR e DoD Sprint 1](DoR-DoD-Sprint1) — Definition of Ready e Definition of Done Sprint 1
+* [Arquitetura do Projeto](Arquitetura-do-projeto) — Design e componentes do sistema
+* [Instalação](Instalação) — Guia de instalação local
+* [DoR e DoD Sprint 1](DoR-DoD-Sprint1) — Critérios de qualidade
+* [Como Contribuir](Como-contribuir) — Processo de desenvolvimento
 
-### 🚀 DevOps
+### 🚀 Deploy
 
-* [Checklist de Deploy](Deployment-Checklist) — Passos para provisionamento e deploy
-* [Arquitetura do Projeto](Arquitetura-do-projeto) - Esquema e Hierarquia de Etapas
+* [Checklist de Deploy](Deployment-Checklist) — Processo de entrega - Esquema e Hierarquia de Etapas
+* [Arquitetura do Projeto](Arquitetura-do-projeto) — Design e componentes do sistema
 * [Teste de Integração](Teste-de-Integracao)
 
