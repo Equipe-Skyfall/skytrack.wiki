@@ -26,7 +26,7 @@ O Skytrack é um **Sistema de Monitoramento Meteorológico** em tempo real, dese
 - [Cronograma](Cronograma) — Timeline e marcos do projeto
 - [Product Backlog](Product-Backlog) — Épicos, user stories e roadmap
 - [Como Contribuir](Como-contribuir) — Processo de desenvolvimento
-- [DoR e DoD Sprint 1](DoR-DoD-Sprint1) — Critérios de qualidade
+- [DoR e DoD](DoR-DoD) — Critérios de qualidade
 
 ### 🚀 Deploy e Operação
 - [Checklist de Deploy](Deployment-Checklist) — Processo de entrega
