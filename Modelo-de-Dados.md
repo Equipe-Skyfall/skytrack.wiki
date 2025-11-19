@@ -2,45 +2,56 @@
 
 ## Diagrama Entidade-Relacionamento
 
-<img src="https://github.com/Equipe-Skyfall/skytrack/blob/main/dev-docs/Modelo-Entidade-Relacionamento.png" alt="Modelo de Entidade-Relacionamento do Skytrack" />
+<img src="https://github.com/Equipe-Skyfall/skytrack/blob/main/dev-docs/Modelagem%20de%20dados.png" alt="Modelo de Entidade-Relacionamento do Skytrack" />
 
 ## Entidades Principais
 
-### Estação
-Representa as estações meteorológicas físicas instaladas em campo. Armazena informações de localização, identificação e status operacional.
+### Estacao
+Representa as estações meteorológicas físicas instaladas em campo. Armazena informações de localização (latitude, longitude), identificação (nome, MAC address), descrição e status operacional.
 
 ### LeituraSensor  
-Registra todas as medições coletadas pelos sensores das estações. Cada leitura é timestampada e vinculada a uma estação específica.
+Registra todas as medições brutas coletadas pelos sensores das estações. Cada leitura contém timestamp, valor bruto e referência à estação que a gerou.
 
-### Parâmetros
-Define os tipos de medições disponíveis (temperatura, umidade, pressão, etc.) e suas configurações como unidade de medida e limites.
+### Tipo_Parametro
+Define os tipos de medições disponíveis (temperatura, umidade, pressão, etc.) com suas configurações como nome, unidade de medida, fator de conversão e limites mínimo/máximo.
 
-### Usuário
-Gerencia os usuários do sistema com diferentes perfis de acesso (administrador, operador).
+### Usuario
+Gerencia os usuários do sistema com credenciais de acesso (nome, email, senha) para autenticação e autorização.
 
-## Entidades de Controle
+## Entidades de Configuração e Controle
+
+### Config_Parametros
+Configura parâmetros específicos por estação, definindo tipos de parâmetros disponíveis e seus limites operacionais para cada estação.
 
 ### Tipo_Alerta
-Configura os diferentes tipos de alertas meteorológicos e suas regras de ativação baseadas em thresholds dos parâmetros.
+Define os tipos de alertas meteorológicos disponíveis no sistema, suas descrições, níveis de gravidade e condições padrão para ativação.
 
 ### AlertasRegistrados
-Histórico de todos os alertas disparados pelo sistema, incluindo data/hora e status de resolução.
+Histórico de todos os alertas disparados pelo sistema, incluindo estação origem, tipo de alerta, timestamp da ocorrência, valor que disparou o alerta e status de resolução.
 
-### Status_Estação
-Enumeração dos possíveis status operacionais das estações (Ativo/Inativo).
+### Leitura_Detalhe
+Tabela de processamento que transforma leituras brutas em dados estruturados, associando cada leitura a seu respectivo tipo de parâmetro com valor já convertido e processado.
 
-### Migração
-Controle de versões e migrações do banco de dados para manutenção do schema.
+## Entidades de Sistema
+
+### Migracao
+Controle de versões e migrações do banco de dados, mantendo histórico de alterações de schema, com timestamps de execução e controle de sincronização.
 
 ## Relacionamentos Principais
 
-- **Estação** → **LeituraSensor**: Uma estação pode ter múltiplas leituras (1:N)
-- **Parâmetros** → **LeituraSensor**: Um parâmetro pode estar em várias leituras (1:N)  
-- **Tipo_Alerta** → **AlertasRegistrados**: Um tipo de alerta pode gerar múltiplos registros (1:N)
-- **Estação** → **AlertasRegistrados**: Uma estação pode ter vários alertas registrados (1:N)
-- **LeituraSensor** → **Leitura_Parâmetro**: Tabela associativa para relacionar leituras com seus parâmetros (N:N)
+- **Estacao** → **LeituraSensor**: Uma estação pode gerar múltiplas leituras (1:N)
+- **Estacao** → **Config_Parametros**: Uma estação pode ter múltiplos parâmetros configurados (1:N)
+- **Tipo_Parametro** → **Config_Parametros**: Um tipo pode ser usado em várias estações (1:N)
+- **LeituraSensor** → **Leitura_Detalhe**: Uma leitura pode gerar múltiplos detalhes processados (1:N)
+- **Tipo_Parametro** → **Leitura_Detalhe**: Um tipo pode estar em várias leituras processadas (1:N)
+- **Tipo_Alerta** → **AlertasRegistrados**: Um tipo pode gerar múltiplos alertas (1:N)
+- **Estacao** → **AlertasRegistrados**: Uma estação pode ter vários alertas registrados (1:N)
+- **LeituraSensor** → **AlertasRegistrados**: Uma leitura pode disparar múltiplos alertas (1:N)
 
-## Tabelas de Ligação
+## Fluxo de Dados
 
-### Leitura_Parâmetro
-Conecta leituras específicas aos parâmetros medidos, permitindo que uma leitura contenha múltiplos parâmetros simultaneamente (temperatura + umidade + pressão, etc.).
+### Processamento de Leituras
+1. **LeituraSensor** recebe dados brutos das estações
+2. **Leitura_Detalhe** processa e converte valores usando **Tipo_Parametro**
+3. **Config_Parametros** define quais parâmetros são válidos para cada estação
+4. **AlertasRegistrados** é populado quando valores excedem limites definidos em **Tipo_Alerta**

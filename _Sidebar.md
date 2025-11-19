@@ -5,7 +5,6 @@
 ### 📦 Produto
 
 * [Visão do Produto](Visao-do-Produto) — Problemas, objetivos e proposta de valor
-* [Funcionalidades](Funcionalidades) — Recursos e capacidades do sistema  
 * [Requisitos](Requisitos) — Especificações funcionais e não funcionais
 * [Arquitetura do Projeto](Arquitetura-do-projeto) — Design e componentes do sistema
 * [Modelo de Dados](Modelo-de-Dados) — Modelagem e relacionamentos
