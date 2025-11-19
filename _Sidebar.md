@@ -14,7 +14,7 @@
 
 ### ⚙️ Processo
 
-* [Gestão](Gestao) — Overview executivo e métricas
+* [Gestão](Gestão) — Overview executivo e métricas
 * [Instalação](Instalação) — Guia de instalação local
 * [DoR e DoD](DoR-DoD) — Critérios de qualidade
 * [Como Contribuir](Como-contribuir) — Processo de desenvolvimento
