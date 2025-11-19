@@ -12,6 +12,7 @@
 ## 👥 Papéis Scrum
 
 ### Product Owner
+- **Avatar**: <img src="https://avatars.githubusercontent.com/u/160733714?v=4" width="50px">
 - **Nome**: [Eduardo Fontes](https://github.com/DuuhZero)
 - **Responsabilidades**:
   - Gerenciamento do Product Backlog
@@ -20,6 +21,7 @@
   - Validação das entregas
 
 ### Scrum Master
+- **Avatar**: <img src="https://avatars.githubusercontent.com/u/162117908?v=4" width="50px">
 - **Nome**: [Paulo Almeida](https://github.com/pauloalmeida46)
 - **Responsabilidades**:
   - Facilitação de cerimônias
