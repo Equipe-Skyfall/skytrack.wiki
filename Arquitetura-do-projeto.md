@@ -4,6 +4,10 @@
 
 O Skytrack é um sistema de ingestão, processamento e apresentação de dados meteorológicos coletados por estações remotas. O fluxo principal é: estações enviam leituras via MQTT → um receptor persiste dados brutos (MongoDB) → um processador transforma e persiste registros normalizados em PostgreSQL → backend (API) expõe dados ao frontend (aplicação web) e integra regras de alerta.
 
+## Diagrama da Arquitetura
+
+<img src="https://github.com/Equipe-Skyfall/skytrack/blob/main/dev-docs/Sistema%20de%20Monitoramento%20Meteorol%C3%B3gico.png" alt="Diagrama da Arquitetura do Sistema Skytrack" />
+
 ## Principais componentes
 
 - **Estações** (dispositivos ESP32, sensores): coletam medidas (vários parâmetros) e publicam mensagens MQTT. Cada estação tem identificador físico (MAC) e timestamp local.
@@ -26,13 +30,21 @@ O Skytrack é um sistema de ingestão, processamento e apresentação de dados m
 
 ## Fluxo de dados
 
-1. Estação publica leitura → MQTT broker.
-2. Receptor (subscriber) persiste a mensagem bruta no MongoDB rapidamente.
-3. Processador valida/agrupa/calibra e escreve versões normalizadas em PostgreSQL.
-4. Regras de `Tipo_Alerta` são avaliadas; quando verdadeiro, insere um `AlertasRegistrados` em Postgres.
-5. Backend expõe APIs para o frontend consultar leituras e alertas; frontend exibe dashboards e permite ações (resolver alerta, parâmetros).
+Conforme ilustrado no diagrama acima, o fluxo de dados no Skytrack segue os seguintes passos:
 
-O diagrama anexo ao projeto mostra esse fluxo com Mosquitto → MongoDB → Processador → PostgreSQL → Backend → Frontend.
+1. **Estações Meteorológicas** (ESP32 + Sensores) com identificadores MAC únicos, coletam dados ambientais e publicam via MQTT.
+
+2. **MQTT Broker (Mosquitto)** recebe as mensagens das estações de forma assíncrona e distribui para os consumidores.
+
+3. **Receptor de Dados** subscreve aos tópicos MQTT, recebe os dados e armazena as mensagens brutas no MongoDB para persistência imediata.
+
+4. **Processador de Dados** consome periodicamente (verifica a cada 3 segundos) os dados brutos do MongoDB, valida, transforma e transfere as informações processadas para o PostgreSQL.
+
+5. **Backend (NestJS + Prisma)** expõe APIs REST/GraphQL que consomem dados do PostgreSQL e implementa regras de negócio, autenticação e alertas.
+
+6. **Frontend (React + Vite)** consome as APIs do backend para exibir dashboards, relatórios e interfaces de administração.
+
+Este fluxo garante **resiliência** (dados não se perdem se algum componente estiver offline), **escalabilidade** (processamento assíncrono) e **flexibilidade** (schema livre no MongoDB para diferentes tipos de sensores).
 
 ## Decisões Arquiteturais
 
