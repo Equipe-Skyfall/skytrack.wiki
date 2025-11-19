@@ -8,6 +8,7 @@
 * [Requisitos](Requisitos) — Especificações funcionais e não funcionais
 * [Arquitetura do Projeto](Arquitetura-do-projeto) — Design e componentes do sistema
 * [Modelo de Dados](Modelo-de-Dados) — Modelagem e relacionamentos
+* [Sistema de Parser](Sistema-de-Parser) — Processamento e transformação de dados
 
 
 
