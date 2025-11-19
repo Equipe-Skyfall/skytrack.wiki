@@ -8,15 +8,22 @@
 * [Funcionalidades](Funcionalidades) — Recursos e capacidades do sistema  
 * [Requisitos](Requisitos) — Especificações funcionais e não funcionais
 
-### ⚙️ Processo
+### ⚙️ Desenvolvimento
 
-* [Instalação](Instalação) — Guia de instalação local
-* [DoR e DoD](DoR-DoD) — Critérios de qualidade
-* [Como Contribuir](Como-contribuir) — Processo de desenvolvimento
-
-### 🚀 DevOps
-
-* [Checklist de Deploy](Deployment-Checklist) — Processo de entrega - Esquema e Hierarquia de Etapas
+* [Tecnologias](Tecnologias) — Stack técnico e ferramentas utilizadas
 * [Arquitetura do Projeto](Arquitetura-do-projeto) — Design e componentes do sistema
-* [Teste de Integração](Teste-de-Integracao) - Trilha de execução, resposavéis e validações
+* [Modelo de Dados](Modelo-de-Dados) — Estrutura do banco de dados e relacionamentos
+* [Instalação](Instalação) — Guia de instalação local
+
+### 📊 Gestão
+
+* [Cronograma](Cronograma) — Timeline e marcos do projeto  
+* [Product Backlog](Product-Backlog) — Épicos, user stories e roadmap
+* [Como Contribuir](Como-contribuir) — Processo de desenvolvimento
+* [DoR e DoD](DoR-DoD) — Critérios de qualidade
+
+### 🚀 Deploy
+
+* [Checklist de Deploy](Deployment-Checklist) — Processo de entrega
+* [Teste de Integração](Teste-de-Integracao) — Trilha de execução e validações
 
