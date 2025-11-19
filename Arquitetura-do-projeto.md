@@ -6,7 +6,7 @@ O Skytrack é um sistema de ingestão, processamento e apresentação de dados m
 
 ## Diagrama da Arquitetura
 
-<img src="https://github.com/Equipe-Skyfall/skytrack/blob/main/dev-docs/Sistema%20de%20Monitoramento%20Meteorol%C3%B3gico.png" alt="Diagrama da Arquitetura do Sistema Skytrack" />
+<img src="https://https://github.com/Equipe-Skyfall/skytrack/blob/main/dev-docs/Arquitetura%20do%20projeto.pdf" alt="Diagrama da Arquitetura do Sistema Skytrack" />
 
 ## Principais componentes
 
