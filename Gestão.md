@@ -28,14 +28,15 @@
   - Garantia da aplicação do Scrum
 
 ### Development Team
-| Nome | Especialidade |
-|------|---------------|--------------------------|
-| [Eduardo Kuwahara](https://github.com/EduardoKuwahara) | [Frontend] | 
-| [Eric Kawata](https://github.com/EduardoKuwahara) | [Backend] |
-| [Fábio Hiroshi](https://github.com/FabioHiros) | [Backend] |
-| [João Pedro França](https://github.com/jofran2001) | [Frontend] |
-| [João Vitor Rossi ](https://github.com/joaorossiferreira) | [Frontend] | 
-| [Kathellyn Caroline](https://github.com/CarolineKathellyn) | [BD] | 
+
+| Avatar | Nome | Especialidade | GitHub |
+|:------:|------|---------------|:------:|
+| <img src="https://avatars.githubusercontent.com/u/162118889?v=4" width="50px"> | Eduardo Kuwahara Jr. | Frontend | [GitHub](https://github.com/EduardoKuwahara) |
+| <img src="https://avatars.githubusercontent.com/u/161594793?v=4" width="50px"> | Eric Kawata | Backend | [GitHub](https://github.com/ericFatec) |
+| <img src="https://avatars.githubusercontent.com/u/144804717?v=4" width="50px"> | Fábio Hiroshi | Backend | [GitHub](https://github.com/FabioHiros) |
+| <img src="https://avatars.githubusercontent.com/u/119539664?v=4" width="50px"> | João Pedro França | Frontend | [GitHub](https://github.com/jofran2001) |
+| <img src="https://avatars.githubusercontent.com/u/162117916?v=4" width="50px"> | João Vitor Rossi | Frontend | [GitHub](https://github.com/joaorossiferreira) |
+| <img src="https://avatars.githubusercontent.com/u/95691713?v=4" width="50px"> | Kathellyn Caroline | Banco de Dados | [GitHub](https://github.com/CarolineKathellyn) | 
 
 
 
