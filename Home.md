@@ -14,23 +14,24 @@ O Skytrack é um **Sistema de Monitoramento Meteorológico** em tempo real, dese
 
 ### 📦 Sobre o Produto
 - [Visão do Produto](Visao-do-Produto) — Problemas, objetivos e proposta de valor
-- [Funcionalidades](Funcionalidades) — Recursos e capacidades do sistema
 - [Requisitos](Requisitos) — Especificações funcionais e não funcionais
 
-### ⚙️ Desenvolvimento  
+### ⚙️ Processo
 - [Arquitetura do Projeto](Arquitetura-do-projeto) — Design e componentes do sistema
 - [Modelo de Dados](Modelo-de-Dados) — Estrutura do banco de dados
 - [Sistema de Parser](Sistema-de-Parser) — Processamento de dados
 - [Instalação](Instalação) — Guia de instalação local
 
 ### 📊 Gestão
-- [Gestão](Gestão) — Metodologia Scrum e regras da equipe
-- [Como Contribuir](Como-contribuir) — Processo de desenvolvimento
+- [Gestão](Gestão) — Overview executivo e métricas
+- [Instalação](Instalação) — Guia de instalação local
 - [DoR e DoD](DoR-DoD) — Critérios de qualidade
+- [Como Contribuir](Como-contribuir) — Processo de desenvolvimento
+- [Checklist](Checklist) — Processo de entrega - Esquema e Hierarquia de Etapas
 
 ### 🚀 DevOps
-- [Checklist de Deploy](Deployment-Checklist) — Processo de entrega
-- [Teste de Integração](Teste-de-Integracao) - Processo de Teste de Integração
+- [CI - Integração Contínua](ci) — Pipeline de CI/CD e automação
+- [Teste de Integração](Teste-de-Integracao) - Trilha de execução, resposavéis e validações
 
 ## 📃 Repositórios do Projeto
 - [🎨 Frontend](https://github.com/Equipe-Skyfall/skytrack-front) — Interface web React

@@ -10,18 +10,16 @@
 * [Modelo de Dados](Modelo-de-Dados) — Modelagem e relacionamentos
 * [Sistema de Parser](Sistema-de-Parser) — Processamento e transformação de dados
 
-
-
 ### ⚙️ Processo
 
 * [Gestão](Gestão) — Overview executivo e métricas
 * [Instalação](Instalação) — Guia de instalação local
 * [DoR e DoD](DoR-DoD) — Critérios de qualidade
 * [Como Contribuir](Como-contribuir) — Processo de desenvolvimento
+* [Checklist](Checklist) — Processo de entrega - Esquema e Hierarquia de Etapas
 
 ### 🚀 DevOps
 
 * [CI - Integração Contínua](ci) — Pipeline de CI/CD e automação
-* [Checklist de Deploy](Deployment-Checklist) — Processo de entrega - Esquema e Hierarquia de Etapas
 * [Teste de Integração](Teste-de-Integracao) - Trilha de execução, resposavéis e validações
 
