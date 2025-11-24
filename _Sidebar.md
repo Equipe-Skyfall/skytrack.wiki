@@ -22,4 +22,6 @@
 
 * [CI - Integração Contínua](ci) — Pipeline de CI/CD e automação
 * [Teste de Integração](Teste-de-Integracao) - Trilha de execução, resposavéis e validações
+* [Teste Unitario](Teste-Unitario) - Trilha de execução, resposavéis e validações
+
 
