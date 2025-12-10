@@ -85,6 +85,7 @@ npx prisma migrate diff
 
 # 2. Testar rollback em staging
 npx prisma migrate resolve --rolled-back <migration>
+```
 
 ---
 
@@ -107,7 +108,7 @@ npx prisma migrate resolve --rolled-back <migration>
 **Para o usuário: Qual versão do Backend usar com meu Database?**
 
 | Versão Database | Versões Backend Compatíveis | Recomendado | Status          |
-|:----------------|:---------------------------|:------------|:----------------|
+|-----------------|----------------------------|-------------|-----------------|
 | v1.0.0          | v1.0.x, v1.1.x             | v1.1.x      | ✅ Estável      |
 | v1.0.1          | v1.0.x, v1.1.x             | v1.1.x      | ✅ Estável      |
 | v1.0.2          | v1.0.x, v1.1.x             | v1.1.x      | ✅ Estável      |
@@ -123,7 +124,7 @@ npx prisma migrate resolve --rolled-back <migration>
 **Para o desenvolvedor: Qual versão do Database preciso ter?**
 
 | Versão Backend | Database Mínimo | Database Máximo | Notas                                  |
-|:---------------|:----------------|:----------------|:---------------------------------------|
+|----------------|-----------------|-----------------|----------------------------------------|
 | v1.0.x         | v1.0.0          | v1.0.5          | Versão inicial estável                 |
 | v1.1.x         | v1.0.0          | v1.1.2          | JSONB opcional (backward compatible)   |
 | v1.2.x         | v1.1.0          | v1.2.0          | Requer novos índices                   |
@@ -133,7 +134,7 @@ npx prisma migrate resolve --rolled-back <migration>
 ### Histórico Database
 
 | Versão | Data  | Tipo    | Mudança             |
-|:-------|:------|:--------|:--------------------|
+|--------|-------|---------|---------------------|
 | v1.0.0 | 09/15 | Initial | Schema base         |
 | v1.0.1 | 09/25 | Minor   | JSONB readings      |
 | v1.0.2 | 09/25 | Minor   | Templates (tipos)   |
