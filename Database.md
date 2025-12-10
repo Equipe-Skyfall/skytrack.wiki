@@ -16,15 +16,15 @@
 
 ### Schema Principal
 
-| Tabela | Propósito | Chave Principal |
-|--------|-----------|-----------------|
-| `meteorological_stations` | Estações meteorológicas | `id` (UUID), `mac_address` (único) |
-| `sensor_readings` | Leituras dos sensores (JSONB) | `id` (UUID), `mongo_id` (único) |
-| `tipo_parametro` | Templates de parâmetros de sensores | `id` (UUID) |
-| `parameter` | Configuração de parâmetros por estação | unique(`station_id`, `tipo_parametro_id`) |
-| `tipo_alerta` | Templates de alertas | `id` (UUID) |
-| `registered_alerts` | Alertas registrados | `id` (UUID) |
-| `migration_states` | Controle de sincronização ETL | `name` (único) |
+| Tabela                    | Propósito                             | Chave Principal                               |
+|:--------------------------|:--------------------------------------|:----------------------------------------------|
+| `meteorological_stations` | Estações meteorológicas               | `id` (UUID), `mac_address` (único)            |
+| `sensor_readings`         | Leituras dos sensores (JSONB)         | `id` (UUID), `mongo_id` (único)               |
+| `tipo_parametro`          | Templates de parâmetros de sensores   | `id` (UUID)                                   |
+| `parameter`               | Configuração de parâmetros por estação| unique(`station_id`, `tipo_parametro_id`)     |
+| `tipo_alerta`             | Templates de alertas                  | `id` (UUID)                                   |
+| `registered_alerts`       | Alertas registrados                   | `id` (UUID)                                   |
+| `migration_states`        | Controle de sincronização ETL         | `name` (único)                                |
 
 ### Decisões Técnicas
 
@@ -68,14 +68,14 @@ npx prisma generate
 
 ### Histórico de Migrações
 
-| Data | Nome | Fase | Descrição |
-|------|------|------|-----------|
-| 2025-09-15 | `20250915204727` | Initial | Schema inicial |
-| 2025-09-25 | `20250925164513` | Expand | JSONB `sensor_readings` |
-| 2025-09-25 | `20250925195025` | Expand | `tipo_parametro` + `tipo_alerta` |
-| 2025-09-25 | `20250925232305` | Contract | Remove campos duplicados |
-| 2025-10-16 | `20251016163104` | Patch | Limpa `tipo_alerta.valor` |
-| 2025-10-19 | `20251019164709` | Patch | Ajusta constraints |
+| Data       | Nome               | Fase     | Descrição                        |
+|:-----------|:-------------------|:---------|:---------------------------------|
+| 2025-09-15 | `20250915204727`   | Initial  | Schema inicial                   |
+| 2025-09-25 | `20250925164513`   | Expand   | JSONB `sensor_readings`          |
+| 2025-09-25 | `20250925195025`   | Expand   | `tipo_parametro` + `tipo_alerta` |
+| 2025-09-25 | `20250925232305`   | Contract | Remove campos duplicados         |
+| 2025-10-16 | `20251016163104`   | Patch    | Limpa `tipo_alerta.valor`        |
+| 2025-10-19 | `20251019164709`   | Patch    | Ajusta constraints               |
 
 ### Validação Pré-Deploy
 
@@ -106,40 +106,40 @@ npx prisma migrate resolve --rolled-back <migration>
 
 **Para o usuário: Qual versão do Backend usar com meu Database?**
 
-| Versão Database | Versões Backend Compatíveis | Recomendado | Status |
-|-----------------|----------------------------|-------------|--------|
-| v1.0.0 | v1.0.x, v1.1.x | v1.1.x | ✅ Estável |
-| v1.0.1 | v1.0.x, v1.1.x | v1.1.x | ✅ Estável |
-| v1.0.2 | v1.0.x, v1.1.x | v1.1.x | ✅ Estável |
-| v1.0.3 | v1.0.x, v1.1.x | v1.1.x | ✅ Estável |
-| v1.0.4 | v1.0.x, v1.1.x | v1.1.x | ✅ Estável |
-| v1.0.5 | v1.0.x, v1.1.x | v1.1.x | ✅ Estável |
-| v1.1.0 | v1.1.x, v1.2.x | v1.2.x | ✅ Estável |
-| v1.1.1 | v1.1.x, v1.2.x | v1.2.x | ✅ Estável |
-| v1.1.2 | v1.1.x, v1.2.x | v1.2.x | ✅ Estável |
-| v1.2.0 | v1.2.x | v1.2.x | ✅ Estável |
-| v2.0.0+ | v2.0.x, v2.1.x | v2.1.x | ⚠️ **Breaking** |
+| Versão Database | Versões Backend Compatíveis | Recomendado | Status          |
+|:----------------|:---------------------------|:------------|:----------------|
+| v1.0.0          | v1.0.x, v1.1.x             | v1.1.x      | ✅ Estável      |
+| v1.0.1          | v1.0.x, v1.1.x             | v1.1.x      | ✅ Estável      |
+| v1.0.2          | v1.0.x, v1.1.x             | v1.1.x      | ✅ Estável      |
+| v1.0.3          | v1.0.x, v1.1.x             | v1.1.x      | ✅ Estável      |
+| v1.0.4          | v1.0.x, v1.1.x             | v1.1.x      | ✅ Estável      |
+| v1.0.5          | v1.0.x, v1.1.x             | v1.1.x      | ✅ Estável      |
+| v1.1.0          | v1.1.x, v1.2.x             | v1.2.x      | ✅ Estável      |
+| v1.1.1          | v1.1.x, v1.2.x             | v1.2.x      | ✅ Estável      |
+| v1.1.2          | v1.1.x, v1.2.x             | v1.2.x      | ✅ Estável      |
+| v1.2.0          | v1.2.x                     | v1.2.x      | ✅ Estável      |
+| v2.0.0+         | v2.0.x, v2.1.x             | v2.1.x      | ⚠️ **Breaking** |
 
 **Para o desenvolvedor: Qual versão do Database preciso ter?**
 
-| Versão Backend | Database Mínimo | Database Máximo | Notas |
-|----------------|-----------------|-----------------|-------|
-| v1.0.x | v1.0.0 | v1.0.5 | Versão inicial estável |
-| v1.1.x | v1.0.0 | v1.1.2 | JSONB opcional (backward compatible) |
-| v1.2.x | v1.1.0 | v1.2.0 | Requer novos índices |
-| v2.0.x | v2.0.0 | latest | ⚠️ **Breaking** - Migração obrigatória |
-| v2.1.x | v2.0.0 | v2.1.0 | Expand-contract aplicado |
+| Versão Backend | Database Mínimo | Database Máximo | Notas                                  |
+|:---------------|:----------------|:----------------|:---------------------------------------|
+| v1.0.x         | v1.0.0          | v1.0.5          | Versão inicial estável                 |
+| v1.1.x         | v1.0.0          | v1.1.2          | JSONB opcional (backward compatible)   |
+| v1.2.x         | v1.1.0          | v1.2.0          | Requer novos índices                   |
+| v2.0.x         | v2.0.0          | latest          | ⚠️ **Breaking** - Migração obrigatória |
+| v2.1.x         | v2.0.0          | v2.1.0          | Expand-contract aplicado               |
 
 ### Histórico Database
 
-| Versão | Data | Tipo | Mudança |
-|--------|------|------|---------|
-| v1.0.0 | 09/15 | Initial | Schema base |
-| v1.0.1 | 09/25 | Minor | JSONB readings |
-| v1.0.2 | 09/25 | Minor | Templates (tipos) |
-| v1.0.3 | 09/25 | Major | Cleanup duplicados |
-| v1.0.4 | 10/16 | Patch | Remove valor |
-| v1.0.5 | 10/19 | Patch | Constraints |
+| Versão | Data  | Tipo    | Mudança             |
+|:-------|:------|:--------|:--------------------|
+| v1.0.0 | 09/15 | Initial | Schema base         |
+| v1.0.1 | 09/25 | Minor   | JSONB readings      |
+| v1.0.2 | 09/25 | Minor   | Templates (tipos)   |
+| v1.0.3 | 09/25 | Major   | Cleanup duplicados  |
+| v1.0.4 | 10/16 | Patch   | Remove valor        |
+| v1.0.5 | 10/19 | Patch   | Constraints         |
 
 ### Verificação
 
@@ -249,9 +249,9 @@ curl https://api.skytrack.com/api/health
 
 ### Métricas Database
 
-| Métrica | Tool | Threshold |
-|---------|------|-----------|
-| Query Latency | pg_stat | p95 > 500ms |
-| Connections | pg_activity | > 80% |
-| Deadlocks | pg_database | > 0 |
+| Métrica       | Tool        | Threshold   |
+|:--------------|:------------|:------------|
+| Query Latency | pg_stat     | p95 > 500ms |
+| Connections   | pg_activity | > 80%       |
+| Deadlocks     | pg_database | > 0         |
 
